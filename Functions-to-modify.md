@@ -12,3 +12,4 @@
     * Kernel GDB - http://elinux.org/Debugging_The_Linux_Kernel_Using_Gdb
     * Kernel timers - http://www.ibm.com/developerworks/library/l-timers-list/
     * **[TCP Output Handling](http://vger.kernel.org/~davem/tcp_output.html)**
+    * **[TCP Socket Bufs](http://vger.kernel.org/~davem/skb.html)**
