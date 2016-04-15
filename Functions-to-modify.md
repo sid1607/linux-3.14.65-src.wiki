@@ -2,6 +2,6 @@
     * Intercept this function to make it deadline aware
 
 * Resources
-** Kernel atomic types - http://www.makelinux.net/books/lkd2/ch09lev1sec1
-** Kernel GDB - http://elinux.org/Debugging_The_Linux_Kernel_Using_Gdb
-** Kernel timers - http://www.ibm.com/developerworks/library/l-timers-list/
+    * Kernel atomic types - http://www.makelinux.net/books/lkd2/ch09lev1sec1
+    * Kernel GDB - http://elinux.org/Debugging_The_Linux_Kernel_Using_Gdb
+    * Kernel timers - http://www.ibm.com/developerworks/library/l-timers-list/
