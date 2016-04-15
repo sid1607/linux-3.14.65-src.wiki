@@ -1,9 +1,9 @@
-* [tcp_output.c:852](https://github.com/sid1607/linux-3.14.65-src/blob/master/net/ipv4/tcp_output.c#L852) - tcp_transmit_skb - sock, sk_buff, clone_it, gfp_mask
+* [tcp_output.c:852](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/ipv4/tcp_output.c#L852) - tcp_transmit_skb - sock, sk_buff, clone_it, gfp_mask
     * Intercept this function to make it deadline aware
 
 * Important functions
-    * [sock.c:2389](https://github.com/sid1607/linux-3.14.65-src/blob/master/net/core/sock.c#L852) - void sock_init_data(struct socket *sock, struct sock *sk)
-    * [sock.c:1503](https://github.com/sid1607/linux-3.14.65-src/blob/master/net/core/sock.c#L852) - void sk_free(struct sock *sk)
+    * [sock.c:2389](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/core/sock.c#L2389) - void sock_init_data(struct socket *sock, struct sock *sk)
+    * [sock.c:1503](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/core/sock.c#L1503) - void sk_free(struct sock *sk)
 
 * Resources
     * Kernel atomic types - http://www.makelinux.net/books/lkd2/ch09lev1sec1
