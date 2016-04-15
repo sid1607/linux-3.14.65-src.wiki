@@ -2,8 +2,8 @@
     * Intercept this function to make it deadline aware
 
 * Important functions
-    * sock.c:2389(https://github.com/sid1607/linux-3.14.65-src/blob/master/net/core/sock.c#L852) - void sock_init_data(struct socket *sock, struct sock *sk)
-    * sock.c:1503(https://github.com/sid1607/linux-3.14.65-src/blob/master/net/core/sock.c#L852) - void sk_free(struct sock *sk)
+    * [sock.c:2389](https://github.com/sid1607/linux-3.14.65-src/blob/master/net/core/sock.c#L852) - void sock_init_data(struct socket *sock, struct sock *sk)
+    * [sock.c:1503](https://github.com/sid1607/linux-3.14.65-src/blob/master/net/core/sock.c#L852) - void sk_free(struct sock *sk)
 
 * Resources
     * Kernel atomic types - http://www.makelinux.net/books/lkd2/ch09lev1sec1
