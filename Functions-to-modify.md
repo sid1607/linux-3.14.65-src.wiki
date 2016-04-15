@@ -2,8 +2,10 @@
     * Intercept this function to make it deadline aware
 
 * Important functions
-    * [sock.c:2389](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/core/sock.c#L2389) - void sock_init_data(struct socket *sock, struct sock *sk)
-    * [sock.c:1503](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/core/sock.c#L1503) - void sk_free(struct sock *sk)
+    * [sock.c:2390](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/core/sock.c#L2389) - void sock_init_data(struct socket *sock, struct sock *sk)
+    * [sock.c:1504](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/core/sock.c#L1503) - void sk_free(struct sock *sk)
+    * [sock.c:986](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/core/sock.c#L686) - int sock_setsockopt(struct socket *sock, int level, int optname,
+		    char __user *optval, unsigned int optlen) 
 
 * Resources
     * Kernel atomic types - http://www.makelinux.net/books/lkd2/ch09lev1sec1
