@@ -13,3 +13,4 @@
     * Kernel timers - http://www.ibm.com/developerworks/library/l-timers-list/
     * **[TCP Output Handling](http://vger.kernel.org/~davem/tcp_output.html)**
     * **[TCP Socket Bufs](http://vger.kernel.org/~davem/skb.html)**
+    * [Linux IP Networking](http://www.cs.unh.edu/cnrg/people/gherrin/linux-net.html#tth_chAp4)
