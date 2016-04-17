@@ -11,6 +11,7 @@
     * Kernel atomic types - http://www.makelinux.net/books/lkd2/ch09lev1sec1
     * Kernel GDB - http://elinux.org/Debugging_The_Linux_Kernel_Using_Gdb
     * Kernel timers - http://www.ibm.com/developerworks/library/l-timers-list/
+    * More about timers - http://www.makelinux.net/ldd3/chp-7-sect-4
     * **[TCP Output Handling](http://vger.kernel.org/~davem/tcp_output.html)**
     * **[TCP Socket Bufs](http://vger.kernel.org/~davem/skb.html)**
     * [Linux IP Networking](http://www.cs.unh.edu/cnrg/people/gherrin/linux-net.html#tth_chAp4)
