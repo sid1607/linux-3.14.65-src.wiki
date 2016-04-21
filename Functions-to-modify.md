@@ -5,7 +5,13 @@
     * [sock.c:2390](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/core/sock.c#L2389) - void sock_init_data(struct socket *sock, struct sock *sk)
     * [sock.c:1504](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/core/sock.c#L1503) - void sk_free(struct sock *sk)
     * [sock.c:986](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/core/sock.c#L686) - int sock_setsockopt(struct socket *sock, int level, int optname,
-		    char __user *optval, unsigned int optlen) 
+		    char __user *optval, unsigned int optlen)
+
+* Add locks and intercept here:
+   * [tcp_output.c:2511](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/ipv4/tcp_output.c) - void tcp_xmit_retransmit_queue(struct sock *sk)
+   * [tcp_output.c:1852](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/ipv4/tcp_output.c#L1852) - static bool tcp_write_xmit(struct sock *sk, unsigned int mss_now, int nonagle,
+			   int push_one, gfp_t gfp)
+
 
 * Resources
     * Kernel atomic types - http://www.makelinux.net/books/lkd2/ch09lev1sec1
