@@ -22,3 +22,6 @@
     * **[TCP Socket Bufs](http://vger.kernel.org/~davem/skb.html)**
     * [Linux IP Networking](http://www.cs.unh.edu/cnrg/people/gherrin/linux-net.html#tth_chAp4)
     * **Linux network stack - http://www.cubrid.org/blog/dev-platform/understanding-tcp-ip-network-stack/**
+
+* Papers
+   * An Evaluation of Network Stack Parallelization Strategies in Modern Operating Systems - https://www.usenix.org/legacy/event/usenix06/tech/full_papers/willmann/willmann_html/Paper_html.html
