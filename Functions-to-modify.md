@@ -1,6 +1,7 @@
 * **INTERCEPTING TCP RETRANSMISSIONS**
-   * Timeout based retransmit - [tcp_timer.c:344](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/ipv4/tcp_timer.c#L344) Intercept this function and call again later in callback
-   * Fast retransmit - 
+   * Timeout based retransmit - [tcp_timer.c:344](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/ipv4/tcp_timer.c#L344) - **void tcp_retransmit_timer(struct sock *sk)** Intercept this function, set state and call again later in callback
+   * Fast retransmit - [tcp_output.c:2505](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/ipv4/tcp_output.c#L2505) - **void tcp_xmit_retransmit_queue(struct sock *sk)** Intercept this, set state and call again in callback
+
 * [tcp_output.c:852](https://github.com/sid1607/linux-3.14.65-src/blob/07850f667008e6e93d961dd60254701e6b7d208c/net/ipv4/tcp_output.c#L852) - tcp_transmit_skb - sock, sk_buff, clone_it, gfp_mask
     * Intercept this function to make it deadline aware
 
